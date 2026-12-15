@@ -227,6 +227,6 @@ El repositorio tiene el dashboard como Power BI Project (`Importaciones_EPP.pbip
 Los datos provienen de Softrade, una plataforma paga, y están licenciados a la cuenta que los descargó, así que no se pueden republicar. No se publican los registros crudos ni el `.pbix` (que los guarda adentro); las capturas, el video y las cifras citadas arriba muestran los resultados del análisis.
 
 ## 👥 Autores
-**Mauro Martínez** y **Máximo García**. Fuente de los datos: [Softrade](https://www.softrade.info).
+**Mauro Martinez** y **Máximo García**. Fuente de los datos: [Softrade](https://www.softrade.info).
 
 Los archivos del proyecto se publican bajo la [licencia MIT](LICENSE). Los datos siguen sujetos a los términos de su fuente.
